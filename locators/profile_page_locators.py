@@ -16,6 +16,6 @@ class ProfilePageLocators:
     )
     ORDERS_HISTORY_BUTTON_ACTIVE = (
         By.XPATH,
-        "//a[contains(@class, 'Account_link_active__') and text()='История заказов']",
+        "//a[contains(@class, 'Account_link_active__')]",
     )
-    LOGIN_FORM = By.XPATH, "//div[contains(@class, 'Auth_login__')]/h2[text()='Вход']"
+    LOGIN_FORM = By.XPATH, "//div[contains(@class, 'Auth_login__')]/h2"

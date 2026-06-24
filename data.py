@@ -9,6 +9,11 @@ class UserData:
     REGISTERED_USER = {"email": "burger@gmail1.com", "password": "123456"}
 
 
+class ProfilePageData:
+    ORDERS_HISTORY_BUTTON_TEXT = "История заказов"
+    LOGIN_PAGE_HEADER = "Вход"
+
+
 class RestorePassworPageData:
     EXPECTED_CLASS_FOCUSED = {}
     RESTORE_HEADER = "Восстановление пароля"

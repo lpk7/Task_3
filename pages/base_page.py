@@ -43,7 +43,6 @@ class BasePage:
         self.driver.execute_script("arguments[0].scrollIntoView();", element)
 
     def wait_overlay_disappear(self, locator):
-        # self.wait.until(expected_conditions.invisibility_of_element_located(locator))
         try:
             try:
                 self.wait.until(

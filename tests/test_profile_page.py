@@ -1,6 +1,6 @@
 import allure
 import pytest
-from locators.profile_page_locators import ProfilePageLocators
+from data import ProfilePageData
 
 
 class TestProfilePage:
@@ -16,8 +16,9 @@ class TestProfilePage:
     def test_go_to_history_page(self, login_user):
         login_user.go_to_profile()
         login_user.go_to_odrers_history()
-        assert login_user.find_element_with_wait(
-            ProfilePageLocators.ORDERS_HISTORY_BUTTON_ACTIVE
+        assert (
+            login_user.get_text_button_with_active_class()
+            == ProfilePageData.ORDERS_HISTORY_BUTTON_TEXT
         )
 
     @allure.title("Выход из аккаунта пользователя")
@@ -25,4 +26,4 @@ class TestProfilePage:
     def test_logout(self, login_user):
         login_user.go_to_profile()
         login_user.logout()
-        assert login_user.find_element_with_wait(ProfilePageLocators.LOGIN_FORM)
+        assert login_user.get_text_login_page_header() == ProfilePageData.LOGIN_PAGE_HEADER
